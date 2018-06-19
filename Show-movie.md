@@ -50,11 +50,10 @@
 
 * **Sample Call:**
 
-  ```
+```
 GET /api/movie/122222/ HTTP/1.1
 Host: localhost:8000
 Content-Type: application/json
 Cache-Control: no-cache
 Postman-Token: fa57c344-5a8a-4259-aa2c-cf3ccde414c8
-
-  ```
+```
