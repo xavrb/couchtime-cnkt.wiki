@@ -33,7 +33,7 @@
     "created_at": "2018-06-17T05:20:06.595643",
     "director": "J.A. Bayona ",
     "genre": "Action",
-    "id": 1,
+    "id": 11,
     "rating": 0,
     "resource_uri": "/api/movie/1/",
     "title": "Jurassic World",
@@ -51,9 +51,6 @@
 * **Sample Call:**
 
 ```
-GET /api/movie/122222/ HTTP/1.1
-Host: localhost:8000
-Content-Type: application/json
-Cache-Control: no-cache
-Postman-Token: fa57c344-5a8a-4259-aa2c-cf3ccde414c8
+curl http://localhost:8000/api/movie/11/
+ 
 ```
