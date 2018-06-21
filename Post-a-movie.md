@@ -4,7 +4,8 @@
 
 * **URL**
 
-  /movie/:id
+ /api/movie/
+
 
 * **Method:**
 
